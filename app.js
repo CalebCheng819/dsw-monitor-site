@@ -24,7 +24,7 @@ const metricKnown = (r,k) => m(r,k).fresh && m(r,k).latest !== null && m(r,k).la
 // Allocation updated by the owner on 2026-12-09; names and active ports remain live API data.
 const allocations = [
  {id:'fudan',name:'复旦 · qianrui',gpu:12,nodes:[['dsw-8ox9zktttck0mubnte',977],['dsw-39vtkvrqohjlhps7yl',987],['dsw-1orp9falqappmmgj3z',923]]},
- {id:'ntu',name:'NTU · 胡连宇',gpu:12,nodes:[['dsw-hgq4odu0jfbvg7iu8x',951],['dsw-3uugyxn93fvqvuvelv',1019],['dsw-qwhdob2zqvzesz1ec5',874]]},
+ {id:'ntu',name:'NTU · 胡连宇',gpu:12,nodes:[['dsw-hgq4odu0jfbvg7iu8x',951],['dsw-3uugyxn93fvqvuvelv',1019],['dsw-jd2x4z2ibhojj3t9qp',938]]},
  {id:'xie',name:'独立合作者 · 谢育林',gpu:8,nodes:[['dsw-9gvgtpzp8iyuikul0q',855],['dsw-xpe3b8qiiq8a4zmi2u',1088]]},
  {id:'hu',name:'独立合作者 · 胡刘兵',gpu:0,nodes:[]},
  {id:'chen',name:'独立合作者 · 陈卢楷',gpu:4,nodes:[['dsw-x885rk24n7y8dtscod',945]]},
