@@ -127,6 +127,7 @@ function render() {
  if(state?.cache_error)warnings.push(state.cache_error);
  if(fromCache)warnings.push('当前显示上次缓存，正在尝试连接；尚未确认当前状态。');
  if(s&&Date.now()-Date.parse(s.collected_at)>180000)warnings.push('最近数据已超过 3 分钟，请勿据此判断当前是否空闲。');
+ if(s?.inventory_warning)warnings.push(s.inventory_warning);
  const errors=displayedErrors(s);
  if(errors.length)warnings.push(`${errors.length} 项查询未成功，详见下方「查询未成功」清单。`);
  $('notice').hidden=!warnings.length;$('notice').textContent=warnings.join(' ');
